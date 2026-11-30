@@ -1,0 +1,1 @@
+Thanks @jeejeelee and @linitra24, that makes sense. Would a one-line start-up warning be welcome when both are set ("tuned shrink config takes precedence; LoRA outputs may not be batch-invariant")? Happy to send the PR if so.

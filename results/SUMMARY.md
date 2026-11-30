@@ -55,4 +55,20 @@ The `det` arms enable the fixed-order split-K reduce that `VLLM_BATCH_INVARIANT=
 
 The tuned folder in these arms is `configs/gb300-nemotron-speed/`. The PR's unit-test file `tests/lora/test_lora_shrink_batch_invariant.py` passed on the same GPU (18 passed).
 
+## PR 69809 (per-adapter rank early-exit), its `vllm/` changes at 0f11ac2 applied to the wheel of its merge base (main at c58be70), two runs per arm
+
+Nemotron Super FP8, `--max-loras 16 --max-lora-rank 256`, 16 synthetic adapters loaded, 16 clients, 3,072 prompt / 512 output tokens, prefix caching off, default (`atomic`) split-K reduction. Baseline is the unmodified c58be70 wheel in the same environment. Order of servers: base, PR, PR, base.
+
+| Adapters loaded | Base req/s (run 1, run 2) | PR req/s (run 1, run 2) | Change (medians) | Inter-token p50, base -> PR |
+|---|---|---|---|---|
+| 16 x rank 64 | 1.258, 1.244 | 1.629, 1.622 | +30% | 22.3 -> 17.0 ms |
+| 16 x rank 128 | 1.252, 1.261 | 1.459, 1.459 | +16% | 22.4 -> 19.0 ms |
+| 16 x rank 256 (full rank) | 1.263, 1.249 | 1.176, 1.183 | -6% | 22.3 -> 23.6 ms |
+| 15 x rank 64 + 1 x rank 256 | 1.235, 1.248 | 1.586, 1.592 | +28% | 22.4 -> 17.5 ms |
+| Base model, no adapter | 2.925, 2.970 | 2.934, 2.968 | 0% | 9.4 -> 9.4 ms |
+
+Output check (`rank-base-kernel`, `rank-pr-kernel`): with `--lora-split-k-reduction kernel`, 16 identical greedy requests sent one at a time gave one distinct output per prompt on both builds, and the output hashes are the same on base and PR for all four prompts, for a rank-64 and a rank-256 adapter. Sent together, the sets of output hashes are also the same on both builds.
+
+Unit tests at the PR head (`tests/lora/test_punica_ops.py`, `tests/lora/test_layers.py`) on this GPU: 4,447 passed, 84 skipped, 5 failed. Four failures are `test_expand_packed_lora_with_missing_group` (`AttributeError: 'MergedColumnParallelLinearWithLoRA' object has no attribute 'lora_a_ranks'`); that test is unchanged by the PR and passes on the base wheel. The fifth, `test_indexer_gate_applies_lora_with_fp32_base`, also fails on the base wheel (differences of about 1e-7).
+
 Runs with any invalid request: none.

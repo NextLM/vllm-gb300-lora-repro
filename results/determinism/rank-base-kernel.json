@@ -1,0 +1,498 @@
+[
+ {
+  "model": "cap-r64-01",
+  "prompt": "long-argparse-30k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 6537,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d",
+   "a96e94b61cd8881d"
+  ],
+  "seconds": 30.2
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "long-argparse-30k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 6537,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 12,
+  "largest_group": 2,
+  "hashes": [
+   "0c9c3cf9b16f2f3b",
+   "6964c8cc78cca614",
+   "6964c8cc78cca614",
+   "00fcb2e887853b03",
+   "7a576a0122fdb551",
+   "7a576a0122fdb551",
+   "d7a8c3f5ec0aa534",
+   "7bbbfa0f63272e18",
+   "7dc27760a5ef85d7",
+   "005c63f7c454db30",
+   "005c63f7c454db30",
+   "cbccf8c070e72af1",
+   "468a2fdc8159848f",
+   "cebedc5bddbb7c52",
+   "4bde572ec3846773",
+   "4bde572ec3846773"
+  ],
+  "seconds": 13.4
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "long-subprocess-30k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 7113,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943",
+   "f76868465a687943"
+  ],
+  "seconds": 28.9
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "long-subprocess-30k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 7113,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 13,
+  "largest_group": 2,
+  "hashes": [
+   "da7653bcecb7f190",
+   "e325ec265eee47bc",
+   "afb1a28610d54111",
+   "dcfae55a194b428a",
+   "e325ec265eee47bc",
+   "d0c17d29bf4f6d2d",
+   "5302dda7c1aa102f",
+   "cc993b9a688e2c2c",
+   "c8321260049f28dd",
+   "c8321260049f28dd",
+   "46a6b1aa25e195ce",
+   "687f6b9f3c567d77",
+   "ea32abad65042485",
+   "33b6fc96e3993e58",
+   "2f3cdd4aaaf13452",
+   "687f6b9f3c567d77"
+  ],
+  "seconds": 14.3
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "mid-textwrap-8k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 2042,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748",
+   "e3b488acaf89e748"
+  ],
+  "seconds": 21.2
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "mid-textwrap-8k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 2042,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 4,
+  "largest_group": 8,
+  "hashes": [
+   "5de30ccb9588bd9d",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "8d72d7e648e54c3e",
+   "a1f096954f17c62a",
+   "8d72d7e648e54c3e",
+   "7c67aed30e19814c",
+   "7c67aed30e19814c",
+   "7c67aed30e19814c",
+   "7c67aed30e19814c",
+   "7c67aed30e19814c",
+   "7c67aed30e19814c"
+  ],
+  "seconds": 5.4
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "short",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 29,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2",
+   "857db6fbe476cac2"
+  ],
+  "seconds": 19.8
+ },
+ {
+  "model": "cap-r64-01",
+  "prompt": "short",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 29,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 2,
+  "largest_group": 15,
+  "hashes": [
+   "548f885de578e399",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb",
+   "8276a8a73ec701fb"
+  ],
+  "seconds": 2.0
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "long-argparse-30k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 6537,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf",
+   "3be455c17ff8a0bf"
+  ],
+  "seconds": 30.8
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "long-argparse-30k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 6537,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 12,
+  "largest_group": 2,
+  "hashes": [
+   "77e067013ff0951a",
+   "fc1b6ec73716a3c5",
+   "fc1b6ec73716a3c5",
+   "87241bb3c4741bd3",
+   "56c2b54193f42796",
+   "56c2b54193f42796",
+   "7af10fdbda8567f2",
+   "4939b8e9d59550eb",
+   "85e23c5dcc1f583d",
+   "0b0daf13cc72f4dd",
+   "85e23c5dcc1f583d",
+   "183234717207cd57",
+   "c57402ccdfcbe499",
+   "708ac93da280c96c",
+   "3d5d6e152793f661",
+   "3d5d6e152793f661"
+  ],
+  "seconds": 13.5
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "long-subprocess-30k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 7113,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae",
+   "3404d88b179fa5ae"
+  ],
+  "seconds": 29.8
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "long-subprocess-30k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 7113,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 12,
+  "largest_group": 2,
+  "hashes": [
+   "7efc76596154f347",
+   "b53f153ad1ab1249",
+   "a3ef6bb5f803d1f8",
+   "a3ef6bb5f803d1f8",
+   "7efc76596154f347",
+   "90a3bfae5fc4ee0d",
+   "cd63ac5f5052c9e4",
+   "25ba64bbf415589b",
+   "c5bd4bca152ca6ca",
+   "c5bd4bca152ca6ca",
+   "1aec3ca27257d326",
+   "476f78123e073a73",
+   "e24d081f473c6098",
+   "7be9d29ac8ff9bb2",
+   "476f78123e073a73",
+   "7755c801341a321a"
+  ],
+  "seconds": 14.4
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "mid-textwrap-8k",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 2042,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991",
+   "7ae0df5f1e3c9991"
+  ],
+  "seconds": 23.4
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "mid-textwrap-8k",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 2042,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 4,
+  "largest_group": 8,
+  "hashes": [
+   "8d185250d1f0057a",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "48f73860ec6f2997",
+   "797830e3d55495bb",
+   "48f73860ec6f2997",
+   "e9239f01d5491648",
+   "e9239f01d5491648",
+   "e9239f01d5491648",
+   "e9239f01d5491648",
+   "e9239f01d5491648",
+   "e9239f01d5491648"
+  ],
+  "seconds": 5.4
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "short",
+  "mode": "sequential",
+  "repeats": 16,
+  "prompt_tokens": 29,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 1,
+  "largest_group": 16,
+  "hashes": [
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705",
+   "78e51489d00b7705"
+  ],
+  "seconds": 19.5
+ },
+ {
+  "model": "cap-r256-01",
+  "prompt": "short",
+  "mode": "concurrent",
+  "repeats": 16,
+  "prompt_tokens": 29,
+  "completion_tokens": [
+   256
+  ],
+  "distinct_outputs": 2,
+  "largest_group": 15,
+  "hashes": [
+   "5c727e3c6090b596",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479",
+   "05de9f1b814ac479"
+  ],
+  "seconds": 2.0
+ }
+]

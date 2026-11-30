@@ -1,0 +1,100 @@
+{
+  "target_prompt_tokens": 3072,
+  "target_output_tokens": 512,
+  "rounds": 25,
+  "mode": "ctx",
+  "workers": 16,
+  "models": [
+    "cap-r64-01",
+    "cap-r64-02",
+    "cap-r64-03",
+    "cap-r64-04",
+    "cap-r64-05",
+    "cap-r64-06",
+    "cap-r64-07",
+    "cap-r64-08",
+    "cap-r64-09",
+    "cap-r64-10",
+    "cap-r64-11",
+    "cap-r64-12",
+    "cap-r64-13",
+    "cap-r64-14",
+    "cap-r64-15",
+    "cap-r256-01"
+  ],
+  "requests": 400,
+  "valid_requests": 400,
+  "failed_requests": 0,
+  "requests_with_retry": 0,
+  "errors_sample": [],
+  "wall_seconds": 323.9084452500101,
+  "requests_per_second": 1.2349168595812878,
+  "predictions_per_second": 0.0,
+  "input_tokens": 1228800,
+  "output_tokens": 204800,
+  "input_tokens_per_second": 3793.664592633716,
+  "output_tokens_per_second": 632.2774321056194,
+  "request_latency_seconds": {
+    "p50": 12.031682716100477,
+    "p95": 16.27115228316979,
+    "p99": 21.36634542233308,
+    "mean": 12.494487932648044,
+    "max": 27.814189987024292,
+    "n": 400
+  },
+  "ttft_seconds": {
+    "p50": 0.4863729625940323,
+    "p95": 1.4151382005074982,
+    "p99": 5.140715594813227,
+    "mean": 0.7570863604120678,
+    "max": 5.140851814066991,
+    "n": 400
+  },
+  "mean_inter_token_latency_seconds_per_request": {
+    "p50": 0.022366607238888492,
+    "p95": 0.03039079759283166,
+    "p99": 0.03969513266301779,
+    "mean": 0.022969129933190117,
+    "max": 0.05348215578852947,
+    "n": 400
+  },
+  "inter_token_gap_seconds_pooled_chunks": {
+    "p50": 0.012833837739890441,
+    "p95": 0.06447364691024024,
+    "p99": 0.23158676283666862,
+    "mean": 0.02859615644360348,
+    "max": 1.7314659871626645,
+    "n": 57744
+  },
+  "prompt_tokens_per_request": {
+    "min": 3072,
+    "max": 3072
+  },
+  "completion_tokens_per_request": {
+    "min": 512,
+    "max": 512
+  },
+  "client_peak_requests_in_flight": 16,
+  "server_requests_running": {
+    "max": 16.0,
+    "fraction_of_samples_at_or_above_workers": 0.583596214511041,
+    "samples": 317
+  },
+  "server_kv_cache_usage_fraction": {
+    "max": 0.17824933687002653,
+    "mean": 0.16517584449706718
+  },
+  "sustained_60s_windows": {
+    "full_windows": 5,
+    "requests_per_second_min_median_max": [
+      1.0833333333333333,
+      1.25,
+      1.3
+    ],
+    "output_tokens_per_second_min_median_max": [
+      554.6666666666666,
+      640.0,
+      665.6
+    ]
+  }
+}
