@@ -10,7 +10,10 @@ export VLLM_BIN=$HOME/kv/venvbase/bin/vllm; export PATH=$HOME/kv/venvbase/bin:$P
 export CPATH=$HOME/.local/share/uv/python/cpython-3.12.16-linux-aarch64-gnu/include/python3.12
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 VLLM_NO_USAGE_STATS=1 DO_NOT_TRACK=1
 unset VLLM_BATCH_INVARIANT KV_CAP_SPLITK KV_LORA_DET VLLM_TUNED_CONFIG_FOLDER PYTHONPATH
-OVL=$HOME/kv/pr69809
+OVL=${OVL:-$HOME/kv/pr69809}
+# Rerun on the later commit be2bfbe79: the same steps with a second patched copy, one arm per call, e.g.
+#   OVL=$HOME/kv/pr69809b ./chain_pr69809.sh prb-1 pr atomic full
+# in the order base-3, prb-1, prb-2, base-4 (atomic, full), then base-kernel-b and prb-kernel (kernel, probe).
 mkdir -p private/runs/dprobe
 load_names() { for n in "$@"; do
     curl -s -o /dev/null -w "$n load %{http_code} %{time_total}s\n" -X POST http://127.0.0.1:8000/v1/load_lora_adapter -H "Content-Type: application/json" \

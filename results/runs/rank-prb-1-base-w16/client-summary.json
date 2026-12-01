@@ -1,0 +1,85 @@
+{
+  "target_prompt_tokens": 3072,
+  "target_output_tokens": 512,
+  "rounds": 12,
+  "mode": "ctx",
+  "workers": 16,
+  "models": [
+    "nemotron-super-vl-fp8"
+  ],
+  "requests": 192,
+  "valid_requests": 192,
+  "failed_requests": 0,
+  "requests_with_retry": 0,
+  "errors_sample": [],
+  "wall_seconds": 63.61537180515006,
+  "requests_per_second": 3.0181384554048365,
+  "predictions_per_second": 0.0,
+  "input_tokens": 589824,
+  "output_tokens": 98304,
+  "input_tokens_per_second": 9271.721335003658,
+  "output_tokens_per_second": 1545.2868891672763,
+  "request_latency_seconds": {
+    "p50": 5.057872125064023,
+    "p95": 6.582002320839092,
+    "p99": 7.724446988271085,
+    "mean": 5.221406064820864,
+    "max": 8.557734312023968,
+    "n": 192
+  },
+  "ttft_seconds": {
+    "p50": 0.20312966010533273,
+    "p95": 1.2204438272863565,
+    "p99": 1.837015442312695,
+    "mean": 0.35289460587349214,
+    "max": 1.8370786742307246,
+    "n": 192
+  },
+  "mean_inter_token_latency_seconds_per_request": {
+    "p50": 0.0094388095901663,
+    "p95": 0.012373287263148647,
+    "p99": 0.014344448775801181,
+    "mean": 0.009527086337528117,
+    "max": 0.014839251479680729,
+    "n": 192
+  },
+  "inter_token_gap_seconds_pooled_chunks": {
+    "p50": 0.005654401262290776,
+    "p95": 0.03804450199822895,
+    "p99": 0.07795063486555581,
+    "mean": 0.011549664089133478,
+    "max": 0.6227158710826188,
+    "n": 27096
+  },
+  "prompt_tokens_per_request": {
+    "min": 3072,
+    "max": 3072
+  },
+  "completion_tokens_per_request": {
+    "min": 512,
+    "max": 512
+  },
+  "client_peak_requests_in_flight": 16,
+  "server_requests_running": {
+    "max": 16.0,
+    "fraction_of_samples_at_or_above_workers": 0.5,
+    "samples": 62
+  },
+  "server_kv_cache_usage_fraction": {
+    "max": 0.17824933687002653,
+    "mean": 0.16656969282108328
+  },
+  "sustained_60s_windows": {
+    "full_windows": 1,
+    "requests_per_second_min_median_max": [
+      2.8666666666666667,
+      2.8666666666666667,
+      2.8666666666666667
+    ],
+    "output_tokens_per_second_min_median_max": [
+      1467.7333333333333,
+      1467.7333333333333,
+      1467.7333333333333
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+code=pr reduction=kernel
+VLLM_BIN=~/kv/venvbase/bin/vllm
+EXTRA=--no-enable-prefix-caching --lora-split-k-reduction kernel
+VLLM_NO_USAGE_STATS=1
+vllm package: ~/kv/pr69809b/vllm/__init__.py 0.34.1rc1.dev247+gc58be7022

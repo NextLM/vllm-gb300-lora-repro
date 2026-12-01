@@ -71,4 +71,22 @@ Output check (`rank-base-kernel`, `rank-pr-kernel`): with `--lora-split-k-reduct
 
 Unit tests at the PR head (`tests/lora/test_punica_ops.py`, `tests/lora/test_layers.py`) on this GPU: 4,447 passed, 84 skipped, 5 failed. Four failures are `test_expand_packed_lora_with_missing_group` (`AttributeError: 'MergedColumnParallelLinearWithLoRA' object has no attribute 'lora_a_ranks'`); that test is unchanged by the PR and passes on the base wheel. The fifth, `test_indexer_gate_applies_lora_with_fp32_base`, also fails on the base wheel (differences of about 1e-7).
 
+### Rerun on be2bfbe (same merge base, same method, one day later)
+
+Arms `rank-base-3`, `rank-prb-1`, `rank-prb-2`, `rank-base-4`, in that order; output check `rank-base-kernel-b`, `rank-prb-kernel`. The 14 patched files are byte-identical to the files at be2bfbe.
+
+| Adapters loaded | Base req/s (run 1, run 2) | PR at be2bfbe req/s (run 1, run 2) | Change (medians) | Change at 0f11ac2 | Inter-token p50, base -> PR |
+|---|---|---|---|---|---|
+| 16 x rank 64 | 1.231, 1.238 | 1.684, 1.687 | +37% | +30% | 22.3 -> 16.6 ms |
+| 16 x rank 128 | 1.262, 1.261 | 1.500, 1.487 | +18% | +16% | 22.4 -> 18.6 ms |
+| 16 x rank 256 (full rank) | 1.250, 1.259 | 1.230, 1.235 | -2% | -6% | 22.3 -> 22.8 ms |
+| 15 x rank 64 + 1 x rank 256 | 1.256, 1.258 | 1.640, 1.635 | +30% | +28% | 22.4 -> 17.1 ms |
+| Base model, no adapter | 2.928, 3.000 | 3.018, 2.934 | 0% | 0% | 9.4 -> 9.4 ms |
+
+Full rank: both PR runs (1.230, 1.235) are below all four base runs measured across the two days (1.249 to 1.263).
+
+Output check: same result as at 0f11ac2. One distinct output per prompt sent one at a time on both builds; the sets of output hashes are the same on base and PR in every case, sequential and concurrent, and the same as the sets recorded at 0f11ac2.
+
+Unit tests at be2bfbe (same two files): 4,455 passed, 84 skipped, 1 failed. All four `test_expand_packed_lora_with_missing_group` cases pass. The one failure is `test_indexer_gate_applies_lora_with_fp32_base`, which also fails on the base wheel.
+
 Runs with any invalid request: none.
